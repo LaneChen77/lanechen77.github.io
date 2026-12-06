@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About Me
 
-I am currently an exchange student in Computer Science at the [University of Tübingen](https://uni-tuebingen.de/en/), Germany. I am a master's student in Statistics at Fudan University, advised by Prof. Jian Wang. I received my B.S. in Data Science from Fudan University, where I spent the first two years of my undergraduate studies in the Department of Physics.
+I am a master's student in Statistics at Fudan University, advised by Prof. Jian Wang, and am currently visiting the [University of Tübingen](https://uni-tuebingen.de/en/), Germany, as an exchange student in Computer Science. At Tübingen, I work closely with [Dr. Wenjing Bian](https://bianwenjing.github.io/) in the [Autonomous Vision Group (AVG)](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/autonomous-vision/home/), led by [Prof. Andreas Geiger](https://www.cvlibs.net/). Prior to my graduate studies, I earned my B.S. in Data Science from Fudan University, after spending my first two years in the Department of Physics.
 
 My research interests include autonomous driving, vision-language models, 3D vision, and embodied AI.
 
@@ -35,16 +35,9 @@ My long-term vision is to build AI systems that can work in the physical world a
 ### [BEV-VLM: Trajectory Planning via Unified BEV Abstraction](https://arxiv.org/abs/2509.25249)
 
 
-> **Reproducibility note (July 2026).** I identified a bug in the Max-V1 backbone implementation used in BEV-VLM, which affects the validity of the reported experiments. The results should not be considered reliable until the bug is fixed and the experiments are rerun. As a co-author, I take responsibility for my part in this oversight.
-
 ### [Less is More: Lean yet Powerful Vision-Language Model for Autonomous Driving](https://arxiv.org/abs/2510.00060)
 
 
-
-
-# Current Research
-
-I am currently exploring next scale prediction model for monocular depth estimation.
 
 # Education
 
