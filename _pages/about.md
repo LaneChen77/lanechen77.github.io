@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About Me
 
-I am a master's student in Statistics at Fudan University, advised by Prof. Jian Wang, and am currently visiting the [University of Tübingen](https://uni-tuebingen.de/en/), Germany, as an exchange student in Computer Science. At Tübingen, I work closely with [Dr. Wenjing Bian](https://bianwenjing.github.io/) in the [Autonomous Vision Group (AVG)](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/autonomous-vision/home/), led by [Prof. Andreas Geiger](https://www.cvlibs.net/). Prior to my graduate studies, I earned my B.S. in Data Science from Fudan University, after spending my first two years in the Department of Physics.
+I am a master's student in Statistics at Fudan University, advised by [Prof. Jian Wang](https://sites.google.com/view/jianwangfudan), and am currently visiting the University of Tübingen, Germany, as an exchange student in Computer Science. At Tübingen, I work closely with [Dr. Wenjing Bian](https://bianwenjing.github.io/) in the [Autonomous Vision Group (AVG)](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/autonomous-vision/home/), led by [Prof. Andreas Geiger](https://www.cvlibs.net/). Prior to my graduate studies, I earned my B.S. in Data Science from Fudan University, after spending my first two years in the Department of Physics.
 
 My research interests include autonomous driving, vision-language models, 3D vision, and embodied AI.
 
