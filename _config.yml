@@ -13,7 +13,7 @@ google_scholar_stats_use_cdn : true
 
 # Google Analytics 4 Measurement ID (e.g. G-XXXXXXXXXX).
 # Set this to enable private analytics reports in your Google Analytics account.
-google_analytics_id      :
+google_analytics_id      : "G-M1CZCGMYQC"
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
